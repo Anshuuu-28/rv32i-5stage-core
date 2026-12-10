@@ -1,0 +1,6 @@
+build/
+fpga/out_*/
+fpga/ooc/
+__pycache__/
+*.vcd
+*.fst
